@@ -77,7 +77,7 @@ private:
         auto injuryResist          = avOwner->GetActorValue(injuryResistAv_val);
         //auto injuryResist = avOwner->GetActorValue(RE::ActorValue::kShieldPerks);
 
-        auto injuryResistMult = std::clamp((1 + injuryResist * -0.01f),0.25f,1.0f);
+        auto injuryResistMult = std::clamp((1 + injuryResist * -0.01f),0.0f,1.0f);
         auto finalChanceMult  = chanceMult * injuryResistMult;
 
         if (health <= maxHealth * fInjuryThresholdMult25) { // If health at or below 25%
